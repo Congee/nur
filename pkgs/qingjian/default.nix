@@ -54,16 +54,16 @@ let
 in
 rustPlatform.buildRustPackage (finalAttrs: {
   pname = "qingjian";
-  version = "0.4.1";
+  version = "0.4.2";
 
   src = fetchFromGitHub {
     owner = "qingjian-team";
     repo = "qingjian";
     tag = "v${finalAttrs.version}";
-    hash = "sha256-tPyPmteBDXQ7ZqelRhRaPg4UVW/GdZy7OQ9h5IJd/HI=";
+    hash = "sha256-wfqUyO1RZDyvYguJNCrDthBck8l6hzRm6v6EoANRvUE=";
   };
 
-  cargoHash = "sha256-/8KtI+xCEk4AHj13D8uhxUVtcJUq94FDFgtkPJXA0SA=";
+  cargoHash = "sha256-c3T3DtE74ctY4KG8QHava7WIm+foSIn4BvCoQv1B/ds=";
 
   nativeBuildInputs = [
     pkg-config

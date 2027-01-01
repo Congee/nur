@@ -1,9 +1,14 @@
 {
   "dicts": [
     {
-      "tag": "base-v1.0.1",
+      "tag": "base-v1.1.2",
       "id": "base",
-      "sha256": "7d687567dfe75130eb57108dd5e7585e9af87195098bb1709ed4d2542eeac3e9"
+      "sha256": "01fc60b689e724b3eb35156f950313bbb91d9ecf56a4432245c22a74367a675b"
+    },
+    {
+      "tag": "chaizi-v1.0.0",
+      "id": "chaizi",
+      "sha256": "c4d07416332bb46ea8e6b2a7c282603213fe61914b3aafcf79897ae2c8494895"
     },
     {
       "tag": "domain-idioms-v1.0.0",
@@ -11,9 +16,9 @@
       "sha256": "48d11037e135fd9657e51ad09cbfb3d141660bdb512375fb9485ba62e8a46798"
     },
     {
-      "tag": "english-v1.0.1",
+      "tag": "english-v1.0.2",
       "id": "english",
-      "sha256": "0f2ca693ea8cea4a5b60e9abaf0b0cd7f2ac836eb63a96643731e4323a9cd998"
+      "sha256": "7a5b71c81a6123d9de0dc77af08d3420a533586637a3b6e0e79cb1258784f2f0"
     },
     {
       "tag": "english-ipa-v1.0.0",
@@ -21,9 +26,9 @@
       "sha256": "bc92605944f113b85ecf5371f200441fb8e341e89c373bd7a75ecc2cafddae75"
     },
     {
-      "tag": "general-v1.0.1",
+      "tag": "general-v1.0.3",
       "id": "general",
-      "sha256": "d42ec2a20193396aaa967b1f2e05e31dfbc5bac790465b6464b975f4e439672b"
+      "sha256": "cde6ceb45b40782795ffd05f2d63a60aaf28db5021cf29c6a904fbf00cf8ebde"
     },
     {
       "tag": "glossary-en-v1.0.0",
@@ -31,14 +36,29 @@
       "sha256": "17f0b54d167736593373555686fa06a157e3af87d7b55b73e339a587cc70d80f"
     },
     {
-      "tag": "glossary-zh-v1.0.0",
+      "tag": "glossary-zh-v1.0.1",
       "id": "glossary-zh",
-      "sha256": "d609ecb78ab1694d0f693b17e1a3e9a2b2b358957d1e165208d3edbc376c3a45"
+      "sha256": "423eabbef82fb38ce3029a1f8a407010df3c1dd3a0fc58d4debd1541022965e6"
     },
     {
-      "tag": "stroke-v1.0.0",
+      "tag": "misreadings-v1.0.1",
+      "id": "misreadings",
+      "sha256": "e2cb874a4389b5e4c0fd1f9ed26302a5efc99371f0c1ae45f321b823e1e3d351"
+    },
+    {
+      "tag": "reigns-v1.0.0",
+      "id": "reigns",
+      "sha256": "e810904e44744b6f03ac6e03b86a26d6e9fa4ab1701f618ad403678909e49b08"
+    },
+    {
+      "tag": "stroke-v1.1.1",
       "id": "stroke",
-      "sha256": "537df23f82be8fae3f1f6a98f7617ec64c95b1dfb7fda67b4f2c8c891ae32d55"
+      "sha256": "12b24782092c4e68e05bee18c63d66fcdc00f99c95b9be0147c30e5686128876"
+    },
+    {
+      "tag": "stroke-order-v1.0.0",
+      "id": "stroke-order",
+      "sha256": "846e710ab1709a2daa885687a295f6fe09b518784055a02632a21c1fbf12259f"
     },
     {
       "tag": "vietnamese-v1.0.0",
